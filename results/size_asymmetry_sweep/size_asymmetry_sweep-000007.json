@@ -1,0 +1,59 @@
+{
+  "job_id": "size_asymmetry_sweep-000007",
+  "job_type": "size_asymmetry_sweep",
+  "params": {
+    "seed": "401",
+    "f": "2",
+    "file_sizes": "2|4",
+    "lambdas": "0.8|0.2",
+    "n": "10",
+    "encoding_mode": "size_proportional",
+    "shared_strands": "0",
+    "trials": "2000",
+    "priority": ""
+  },
+  "result": {
+    "f": 2,
+    "k_total": 6,
+    "encoding_mode": "size_proportional",
+    "size_ratio": 2,
+    "p_top": 0.8,
+    "p_rest": 0.2,
+    "t_lambda": 8.5822,
+    "e_hottest": 8.366,
+    "e_coldest": 9.447,
+    "std_weighted": 5.056888807,
+    "p95_weighted": 18.8,
+    "per_file_e": [
+      8.366,
+      9.447
+    ],
+    "per_file_std": [
+      5.260327366,
+      4.243134572
+    ],
+    "per_file_sizes": [
+      2,
+      4
+    ],
+    "rank_full": true,
+    "trials": 2000,
+    "nominal_rate": 0.6,
+    "encode_time_ms": 0.327951,
+    "decode_time_ms": 56.468672,
+    "ins_rate": 0,
+    "del_rate": 0,
+    "sub_rate": 0,
+    "detection_rate": 1,
+    "correction_rate": 1,
+    "undetected_error_rate": 0,
+    "effective_goodput_rate": 0.6
+  },
+  "contributors": [
+    "test",
+    "Ariadna"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T09:25:26Z",
+  "quorum": 2
+}
