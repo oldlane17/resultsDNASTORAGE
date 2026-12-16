@@ -39,8 +39,8 @@
     "rank_full": true,
     "trials": 2000,
     "nominal_rate": 0.6,
-    "encode_time_ms": 0.434234,
-    "decode_time_ms": 75.006499,
+    "encode_time_ms": 0.31018,
+    "decode_time_ms": 54.751132,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -54,6 +54,6 @@
     "Ariadna"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:25:31Z",
+  "validated_at": "2026-12-16T09:25:33Z",
   "quorum": 2
 }
