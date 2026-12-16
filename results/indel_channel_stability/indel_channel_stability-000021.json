@@ -1,0 +1,49 @@
+{
+  "job_id": "indel_channel_stability-000021",
+  "job_type": "indel_channel_stability",
+  "params": {
+    "seed": "501",
+    "file_sizes": "equal:2",
+    "lambdas": "tiered_5",
+    "n": "150",
+    "encoding_mode": "individual",
+    "shared_strands": "0",
+    "dropout_rate": "0.10",
+    "permanent_loss": "3",
+    "trials": "60",
+    "f": "50",
+    "priority": "75"
+  },
+  "result": {
+    "encoding_mode": "individual",
+    "dropout_rate": 0.1,
+    "permanent_loss": 3,
+    "e_hot_cond": 137.15,
+    "e_cold_cond": 134.711864407,
+    "t_lambda_cond": 11.059931209,
+    "std_weighted_cond": 7.287679394,
+    "p95_weighted_cond": 25.890709046,
+    "hot_success_rate": 1,
+    "cold_success_rate": 0.983333333,
+    "both_success_rate": 0.983333333,
+    "wasted_draws_mean": 18.9,
+    "trials": 60,
+    "nominal_rate": 0.666666667,
+    "encode_time_ms": 1.094223,
+    "decode_time_ms": 323.107631,
+    "ins_rate": 0,
+    "del_rate": 0,
+    "sub_rate": 0,
+    "detection_rate": 1,
+    "correction_rate": 0.983333333,
+    "undetected_error_rate": 0,
+    "effective_goodput_rate": 0.655555556
+  },
+  "contributors": [
+    "test",
+    "Ariadna"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T09:26:07Z",
+  "quorum": 2
+}
