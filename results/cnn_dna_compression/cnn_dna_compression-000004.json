@@ -25,8 +25,8 @@
     "max_homopolymer_worst": 5,
     "n_images": 24,
     "nominal_rate": 0.020408163,
-    "encode_time_ms": 13.598963,
-    "decode_time_ms": 12.356889,
+    "encode_time_ms": 10.643177,
+    "decode_time_ms": 9.530454,
     "ins_rate": 0,
     "del_rate": 0,
     "detection_rate": 0,
@@ -39,6 +39,6 @@
     "Urs"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T10:27:14Z",
+  "validated_at": "2026-12-16T10:27:17Z",
   "quorum": 2
 }
