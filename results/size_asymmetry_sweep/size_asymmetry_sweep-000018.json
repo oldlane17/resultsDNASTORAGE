@@ -39,8 +39,8 @@
     "rank_full": true,
     "trials": 2000,
     "nominal_rate": 0.6,
-    "encode_time_ms": 0.349285,
-    "decode_time_ms": 69.828493,
+    "encode_time_ms": 0.397999,
+    "decode_time_ms": 68.668645,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -54,6 +54,6 @@
     "Urs"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:25:44Z",
+  "validated_at": "2026-12-16T09:25:46Z",
   "quorum": 2
 }
