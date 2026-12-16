@@ -238,8 +238,8 @@
     "n_distinct_cols": 150,
     "trials": 60,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 23.318901,
-    "decode_time_ms": 122.822945,
+    "encode_time_ms": 22.849886,
+    "decode_time_ms": 124.131247,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -253,6 +253,6 @@
     "Ariadna"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:26:47Z",
+  "validated_at": "2026-12-16T09:26:48Z",
   "quorum": 2
 }
