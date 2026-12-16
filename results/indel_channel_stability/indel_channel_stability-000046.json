@@ -29,8 +29,8 @@
     "wasted_draws_mean": 70.5,
     "trials": 20,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 533.745171,
-    "decode_time_ms": 1108.972331,
+    "encode_time_ms": 515.962261,
+    "decode_time_ms": 1134.233888,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -44,6 +44,6 @@
     "anonymous"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:33:51Z",
+  "validated_at": "2026-12-16T09:33:54Z",
   "quorum": 2
 }
