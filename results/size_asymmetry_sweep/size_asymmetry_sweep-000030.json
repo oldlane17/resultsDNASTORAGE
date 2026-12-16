@@ -63,8 +63,8 @@
     "rank_full": true,
     "trials": 120,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 0.853241,
-    "decode_time_ms": 57.083697,
+    "encode_time_ms": 1.034097,
+    "decode_time_ms": 72.706053,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -78,6 +78,6 @@
     "anonymous"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:29:14Z",
+  "validated_at": "2026-12-16T09:29:15Z",
   "quorum": 2
 }
