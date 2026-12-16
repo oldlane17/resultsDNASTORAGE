@@ -1,0 +1,83 @@
+{
+  "job_id": "size_asymmetry_sweep-000030",
+  "job_type": "size_asymmetry_sweep",
+  "params": {
+    "seed": "401",
+    "f": "10",
+    "file_sizes": "asymmetric:1:4",
+    "lambdas": "zipf",
+    "n": "51",
+    "encoding_mode": "size_proportional",
+    "shared_strands": "0",
+    "trials": "120",
+    "priority": "75"
+  },
+  "result": {
+    "f": 10,
+    "k_total": 34,
+    "encoding_mode": "size_proportional",
+    "size_ratio": 4,
+    "p_top": 0.373112724,
+    "p_rest": 0.626887276,
+    "t_lambda": 45.028157002,
+    "e_hottest": 26.733333333,
+    "e_coldest": 53.708333333,
+    "std_weighted": 32.912665544,
+    "p95_weighted": 108.376625391,
+    "per_file_e": [
+      26.733333333,
+      54.208333333,
+      56.825,
+      54.9,
+      58.208333333,
+      55.958333333,
+      55.266666667,
+      58.241666667,
+      60.033333333,
+      53.708333333
+    ],
+    "per_file_std": [
+      24.872251384,
+      54.642000914,
+      30.957676081,
+      34.077705322,
+      28.975246859,
+      31.060531181,
+      32.349841147,
+      30.580221231,
+      31.027389334,
+      28.295581467
+    ],
+    "per_file_sizes": [
+      1,
+      1,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "rank_full": true,
+    "trials": 120,
+    "nominal_rate": 0.666666667,
+    "encode_time_ms": 0.853241,
+    "decode_time_ms": 57.083697,
+    "ins_rate": 0,
+    "del_rate": 0,
+    "sub_rate": 0,
+    "detection_rate": 1,
+    "correction_rate": 1,
+    "undetected_error_rate": 0,
+    "effective_goodput_rate": 0.666666667
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T09:29:14Z",
+  "quorum": 2
+}
