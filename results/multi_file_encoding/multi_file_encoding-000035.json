@@ -438,8 +438,8 @@
     "n_distinct_cols": 300,
     "trials": 40,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 89.701014,
-    "decode_time_ms": 305.539523,
+    "encode_time_ms": 140.071559,
+    "decode_time_ms": 402.011364,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -453,6 +453,6 @@
     "Moritz"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:27:05Z",
+  "validated_at": "2026-12-16T09:27:07Z",
   "quorum": 2
 }
