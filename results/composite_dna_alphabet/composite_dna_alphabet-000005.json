@@ -1,0 +1,36 @@
+{
+  "job_id": "composite_dna_alphabet-000005",
+  "job_type": "composite_dna_alphabet",
+  "params": {
+    "seed": "801",
+    "alphabet_mode": "iupac_15",
+    "read_depth": "5",
+    "sub_rate": "0.02",
+    "n_symbols": "4000"
+  },
+  "result": {
+    "alphabet_mode": "iupac_15",
+    "alphabet_size": 15,
+    "alphabet_letters": "ACGTMRWSYKVHDBN",
+    "read_depth": 5,
+    "sub_rate": 0.02,
+    "bits_per_cycle": 3.906890596,
+    "logical_density_gain": 1.953445298,
+    "symbol_accuracy": 0.7585,
+    "symbol_error_rate": 0.2415,
+    "effective_bits_per_cycle": 2.963376517,
+    "cycles_for_1024_bits": 263,
+    "acc_1comp": 0.902764538,
+    "acc_2comp": 0.868769716,
+    "acc_3comp": 0.59266055,
+    "acc_4comp": 0.231884058,
+    "n_symbols": 4000
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T07:42:16Z",
+  "quorum": 2
+}
