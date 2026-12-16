@@ -26,8 +26,8 @@
     "acc_4comp": -1,
     "n_symbols": 4000,
     "nominal_rate": 1,
-    "encode_time_ms": 0.258166,
-    "decode_time_ms": 1.51553,
+    "encode_time_ms": 0.352799,
+    "decode_time_ms": 1.896342,
     "ins_rate": 0,
     "del_rate": 0,
     "detection_rate": 0,
@@ -40,6 +40,6 @@
     "Moritz"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T10:25:10Z",
+  "validated_at": "2026-12-16T10:25:11Z",
   "quorum": 2
 }
