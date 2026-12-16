@@ -1,0 +1,63 @@
+{
+  "job_id": "multi_file_encoding-000002",
+  "job_type": "multi_file_encoding",
+  "params": {
+    "seed": "201",
+    "f": "4",
+    "file_sizes": "2|2|2|2",
+    "lambdas": "0.65|0.20|0.10|0.05",
+    "n": "12",
+    "encoding_mode": "demand_weighted",
+    "abundance_mode": "uniform",
+    "abundance_alpha": "0.0",
+    "shared_strands": "0",
+    "trials": "1500"
+  },
+  "result": {
+    "f": 4,
+    "encoding_mode": "demand_weighted",
+    "abundance_mode": "uniform",
+    "p_top": 0.65,
+    "p_rest": 0.35,
+    "t_lambda": 9.386066667,
+    "e_hottest": 7.238,
+    "e_coldest": 18.146,
+    "std_weighted": 6.372872817,
+    "p95_weighted": 22.2875,
+    "max_worst": 84,
+    "per_file_e": [
+      7.238,
+      10.018666667,
+      17.703333333,
+      18.146
+    ],
+    "per_file_std": [
+      4.932750011,
+      6.302247077,
+      12.651613424,
+      12.819491046
+    ],
+    "per_file_p95": [
+      17.05,
+      23,
+      44.05,
+      44
+    ],
+    "lambdas_norm": [
+      0.65,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "rank_full": true,
+    "n_distinct_cols": 10,
+    "trials": 1500
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T08:03:32Z",
+  "quorum": 2
+}
