@@ -50,8 +50,8 @@
     ],
     "trials": 1500,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 0.423327,
-    "decode_time_ms": 349.37361,
+    "encode_time_ms": 0.469272,
+    "decode_time_ms": 345.139151,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -65,6 +65,6 @@
     "Urs"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T10:26:02Z",
+  "validated_at": "2026-12-16T10:26:04Z",
   "quorum": 2
 }
