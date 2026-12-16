@@ -1,0 +1,43 @@
+{
+  "job_id": "two_file_encoding-000013",
+  "job_type": "two_file_encoding",
+  "params": {
+    "seed": "101",
+    "s_hot": "3",
+    "s_cold": "3",
+    "n": "10",
+    "p_hot": "0.7",
+    "encoding_mode": "hybrid",
+    "n_hot": "6",
+    "shared_strands": "2",
+    "trials": "2000"
+  },
+  "result": {
+    "encoding_mode": "hybrid",
+    "p_hot": 0.7,
+    "p_cold": 0.3,
+    "e_hot": 7.3685,
+    "e_cold": 10.1285,
+    "t_lambda": 8.1965,
+    "std_hot": 3.027822278,
+    "std_cold": 4.41723757,
+    "std_weighted": 3.444646866,
+    "p95_hot": 13,
+    "p95_cold": 18,
+    "max_hot": 27,
+    "max_cold": 38,
+    "rank_full": true,
+    "n_distinct_cols": 10,
+    "n_hot_cols": 5,
+    "n_cold_cols": 3,
+    "n_shared_cols": 2,
+    "trials": 2000
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T08:02:33Z",
+  "quorum": 2
+}
