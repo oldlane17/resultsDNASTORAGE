@@ -1,0 +1,39 @@
+{
+  "job_id": "error_rate_optimization-000002",
+  "job_type": "error_rate_optimization",
+  "params": {
+    "seed": "901",
+    "experiment_mode": "uncoded",
+    "k_blocks": "4",
+    "block_info_bits": "8",
+    "target_rate": "1.0",
+    "ins_rate": "0.02",
+    "del_rate": "0.0",
+    "sub_rate": "0.0",
+    "trials": "400"
+  },
+  "result": {
+    "experiment_mode": "uncoded",
+    "info_bits": 32,
+    "sent_bits": 32,
+    "nominal_rate": 1,
+    "encode_time_ms": 0.025712,
+    "decode_time_ms": 60.441497,
+    "ins_rate": 0.02,
+    "del_rate": 0,
+    "sub_rate": 0,
+    "detection_rate": 1,
+    "correction_rate": 0.47,
+    "undetected_error_rate": 0,
+    "effective_goodput_rate": 0.47,
+    "mean_edit_distance": 0.191875,
+    "trials": 400
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T09:30:41Z",
+  "quorum": 2
+}
