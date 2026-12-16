@@ -1,0 +1,48 @@
+{
+  "job_id": "size_asymmetry_sweep-000014",
+  "job_type": "size_asymmetry_sweep",
+  "params": {
+    "seed": "401",
+    "f": "2",
+    "file_sizes": "3|3",
+    "lambdas": "0.8|0.2",
+    "n": "10",
+    "encoding_mode": "hybrid",
+    "shared_strands": "2",
+    "trials": "2000"
+  },
+  "result": {
+    "f": 2,
+    "k_total": 6,
+    "encoding_mode": "hybrid",
+    "size_ratio": 1,
+    "p_top": 0.8,
+    "p_rest": 0.2,
+    "t_lambda": 8.114,
+    "e_hottest": 7.6725,
+    "e_coldest": 9.88,
+    "std_weighted": 3.332210403,
+    "p95_weighted": 14,
+    "per_file_e": [
+      7.6725,
+      9.88
+    ],
+    "per_file_std": [
+      3.076726142,
+      4.354147448
+    ],
+    "per_file_sizes": [
+      3,
+      3
+    ],
+    "rank_full": true,
+    "trials": 2000
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T08:04:56Z",
+  "quorum": 2
+}
