@@ -1,0 +1,63 @@
+{
+  "job_id": "multi_file_encoding-000017",
+  "job_type": "multi_file_encoding",
+  "params": {
+    "seed": "201",
+    "f": "4",
+    "file_sizes": "2|2|2|2",
+    "lambdas": "0.85|0.08|0.04|0.03",
+    "n": "12",
+    "encoding_mode": "temperature_tiered",
+    "abundance_mode": "demand_weighted",
+    "abundance_alpha": "0.5",
+    "shared_strands": "1",
+    "trials": "1500"
+  },
+  "result": {
+    "f": 4,
+    "encoding_mode": "temperature_tiered",
+    "abundance_mode": "demand_weighted",
+    "p_top": 0.85,
+    "p_rest": 0.15,
+    "t_lambda": 8.639953333,
+    "e_hottest": 4.228666667,
+    "e_coldest": 39.54,
+    "std_weighted": 5.302550751,
+    "p95_weighted": 19.25,
+    "max_worst": 153,
+    "per_file_e": [
+      4.228666667,
+      29.720666667,
+      37.043333333,
+      39.54
+    ],
+    "per_file_std": [
+      2.7083288,
+      17.936219582,
+      22.358655048,
+      22.374250081
+    ],
+    "per_file_p95": [
+      10,
+      65,
+      78,
+      81
+    ],
+    "lambdas_norm": [
+      0.85,
+      0.08,
+      0.04,
+      0.03
+    ],
+    "rank_full": true,
+    "n_distinct_cols": 10,
+    "trials": 1500
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T08:04:16Z",
+  "quorum": 2
+}
