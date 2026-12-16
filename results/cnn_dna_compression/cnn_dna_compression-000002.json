@@ -25,8 +25,8 @@
     "max_homopolymer_worst": 4,
     "n_images": 24,
     "nominal_rate": 0.010204082,
-    "encode_time_ms": 12.866279,
-    "decode_time_ms": 11.36669,
+    "encode_time_ms": 16.901391,
+    "decode_time_ms": 15.283112,
     "ins_rate": 0,
     "del_rate": 0,
     "detection_rate": 0,
@@ -39,6 +39,6 @@
     "Moritz"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T10:27:10Z",
+  "validated_at": "2026-12-16T10:27:13Z",
   "quorum": 2
 }
