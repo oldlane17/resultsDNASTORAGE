@@ -1,0 +1,37 @@
+{
+  "job_id": "indel_channel_stability-000003",
+  "job_type": "indel_channel_stability",
+  "params": {
+    "seed": "501",
+    "file_sizes": "3|3",
+    "lambdas": "0.75|0.25",
+    "n": "10",
+    "encoding_mode": "hybrid",
+    "shared_strands": "2",
+    "dropout_rate": "0.0",
+    "permanent_loss": "0",
+    "trials": "1500"
+  },
+  "result": {
+    "encoding_mode": "hybrid",
+    "dropout_rate": 0,
+    "permanent_loss": 0,
+    "e_hot_cond": 8.133333333,
+    "e_cold_cond": 9.928666667,
+    "t_lambda_cond": 8.582166667,
+    "std_weighted_cond": 4.170983064,
+    "p95_weighted_cond": 16.5,
+    "hot_success_rate": 1,
+    "cold_success_rate": 1,
+    "both_success_rate": 1,
+    "wasted_draws_mean": 0,
+    "trials": 1500
+  },
+  "contributors": [
+    "anonymous",
+    "anonymous"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T08:05:24Z",
+  "quorum": 2
+}
