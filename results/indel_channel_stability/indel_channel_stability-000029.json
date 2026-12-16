@@ -29,8 +29,8 @@
     "wasted_draws_mean": 42,
     "trials": 40,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 43.170981,
-    "decode_time_ms": 479.325323,
+    "encode_time_ms": 39.577374,
+    "decode_time_ms": 448.433189,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -44,6 +44,6 @@
     "Moritz"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:26:23Z",
+  "validated_at": "2026-12-16T09:26:25Z",
   "quorum": 2
 }
