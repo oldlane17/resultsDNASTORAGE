@@ -1,0 +1,77 @@
+{
+  "job_id": "sitemap_registry-000006",
+  "job_type": "sitemap_registry",
+  "params": {
+    "seed": "301",
+    "f": "4",
+    "file_sizes": "2|2|2|2",
+    "lambdas": "0.40|0.30|0.20|0.10",
+    "variant": "ordered_hot_encoding",
+    "entries_per_chunk": "1",
+    "reg_extra": "2",
+    "data_n": "12",
+    "abundance_alpha": "0.5",
+    "trials": "1500",
+    "priority": ""
+  },
+  "result": {
+    "f": 4,
+    "variant": "ordered_hot_encoding",
+    "hot_encoded": true,
+    "reg_weighted": 4.854533333,
+    "data_weighted": 10.607133333,
+    "t_lambda": 15.461666667,
+    "e_hottest": 8.521333333,
+    "e_coldest": 42.488666667,
+    "std_weighted": 7.777229404,
+    "p95_weighted": 30.7,
+    "per_file_e_reg": [
+      2.127333333,
+      3.726666667,
+      7.94,
+      12.976
+    ],
+    "per_file_e_data": [
+      6.394,
+      9.330666667,
+      11.495333333,
+      29.512666667
+    ],
+    "per_file_e_total": [
+      8.521333333,
+      13.057333333,
+      19.435333333,
+      42.488666667
+    ],
+    "per_file_std_total": [
+      4.201612177,
+      6.427289181,
+      9.360011657,
+      22.96395447
+    ],
+    "sitemap_order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "trials": 1500,
+    "nominal_rate": 0.666666667,
+    "encode_time_ms": 0.425468,
+    "decode_time_ms": 424.19941,
+    "ins_rate": 0,
+    "del_rate": 0,
+    "sub_rate": 0,
+    "detection_rate": 1,
+    "correction_rate": 1,
+    "undetected_error_rate": 0,
+    "effective_goodput_rate": 0.666666667
+  },
+  "contributors": [
+    "test",
+    "Moritz"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T10:26:37Z",
+  "quorum": 2
+}
