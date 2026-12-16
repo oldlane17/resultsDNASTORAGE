@@ -438,8 +438,8 @@
     "n_distinct_cols": 280,
     "trials": 40,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 29.847832,
-    "decode_time_ms": 328.167954,
+    "encode_time_ms": 71.224274,
+    "decode_time_ms": 793.694291,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -453,6 +453,6 @@
     "Urs"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:27:08Z",
+  "validated_at": "2026-12-16T09:27:10Z",
   "quorum": 2
 }
