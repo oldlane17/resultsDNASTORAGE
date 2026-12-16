@@ -39,8 +39,8 @@
     "rank_full": true,
     "trials": 2000,
     "nominal_rate": 0.6,
-    "encode_time_ms": 0.380324,
-    "decode_time_ms": 82.048143,
+    "encode_time_ms": 0.296379,
+    "decode_time_ms": 51.448663,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -54,6 +54,6 @@
     "Sofia"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:25:36Z",
+  "validated_at": "2026-12-16T09:25:39Z",
   "quorum": 2
 }
