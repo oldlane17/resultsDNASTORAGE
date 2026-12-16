@@ -238,8 +238,8 @@
     "n_distinct_cols": 169,
     "trials": 60,
     "nominal_rate": 0.666666667,
-    "encode_time_ms": 13.657088,
-    "decode_time_ms": 259.182648,
+    "encode_time_ms": 23.944071,
+    "decode_time_ms": 293.153022,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -253,6 +253,6 @@
     "Sofia"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:26:58Z",
+  "validated_at": "2026-12-16T09:27:00Z",
   "quorum": 2
 }
