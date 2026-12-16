@@ -29,8 +29,8 @@
     "wasted_draws_mean": 58.257142857,
     "trials": 35,
     "nominal_rate": 0.66751269,
-    "encode_time_ms": 38.963208,
-    "decode_time_ms": 501.662909,
+    "encode_time_ms": 56.102342,
+    "decode_time_ms": 690.886973,
     "ins_rate": 0,
     "del_rate": 0,
     "sub_rate": 0,
@@ -44,6 +44,6 @@
     "Sofia"
   ],
   "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
-  "validated_at": "2026-12-16T09:33:31Z",
+  "validated_at": "2026-12-16T09:33:30Z",
   "quorum": 2
 }
