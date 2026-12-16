@@ -1,0 +1,49 @@
+{
+  "job_id": "indel_channel_stability-000015",
+  "job_type": "indel_channel_stability",
+  "params": {
+    "seed": "501",
+    "file_sizes": "equal:2",
+    "lambdas": "tiered_5",
+    "n": "30",
+    "encoding_mode": "individual",
+    "shared_strands": "0",
+    "dropout_rate": "0.10",
+    "permanent_loss": "1",
+    "trials": "120",
+    "f": "10",
+    "priority": "75"
+  },
+  "result": {
+    "encoding_mode": "individual",
+    "dropout_rate": 0.1,
+    "permanent_loss": 1,
+    "e_hot_cond": 31.633333333,
+    "e_cold_cond": 25.591666667,
+    "t_lambda_cond": 12.210098039,
+    "std_weighted_cond": 9.002015596,
+    "p95_weighted_cond": 24.742941176,
+    "hot_success_rate": 1,
+    "cold_success_rate": 1,
+    "both_success_rate": 1,
+    "wasted_draws_mean": 3.991666667,
+    "trials": 120,
+    "nominal_rate": 0.666666667,
+    "encode_time_ms": 0.334802,
+    "decode_time_ms": 37.787129,
+    "ins_rate": 0,
+    "del_rate": 0,
+    "sub_rate": 0,
+    "detection_rate": 1,
+    "correction_rate": 1,
+    "undetected_error_rate": 0,
+    "effective_goodput_rate": 0.666666667
+  },
+  "contributors": [
+    "test",
+    "Moritz"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T09:25:59Z",
+  "quorum": 2
+}
