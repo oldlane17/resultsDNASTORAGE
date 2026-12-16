@@ -1,0 +1,44 @@
+{
+  "job_id": "cnn_dna_compression-000008",
+  "job_type": "cnn_dna_compression",
+  "params": {
+    "seed": "701",
+    "n_images": "24",
+    "latent_dim": "20",
+    "q_bits": "8",
+    "sub_rate": "0.01",
+    "n_filters": "8"
+  },
+  "result": {
+    "latent_dim": 20,
+    "q_bits": 8,
+    "sub_rate": 0.01,
+    "raw_nt": 3136,
+    "compressed_nt": 80,
+    "compression_ratio": 39.2,
+    "mean_mse_clean": 0.027037975,
+    "mean_mse_noisy": 0.027206856,
+    "mean_psnr_clean_db": 15.714154792,
+    "mean_psnr_noisy_db": 15.686742357,
+    "psnr_drop_db": 0.027412434,
+    "mean_gc_content": 0.571875,
+    "max_homopolymer_worst": 6,
+    "n_images": 24,
+    "nominal_rate": 0.025510204,
+    "encode_time_ms": 16.423212,
+    "decode_time_ms": 17.207588,
+    "ins_rate": 0,
+    "del_rate": 0,
+    "detection_rate": 0,
+    "correction_rate": 0.998255558,
+    "undetected_error_rate": 0.001744442,
+    "effective_goodput_rate": 0.025465703
+  },
+  "contributors": [
+    "test",
+    "Moritz"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-16T10:27:27Z",
+  "quorum": 2
+}
