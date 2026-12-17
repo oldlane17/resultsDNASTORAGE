@@ -1,0 +1,49 @@
+{
+  "job_id": "indel_channel_stability-000161",
+  "job_type": "indel_channel_stability",
+  "params": {
+    "seed": "501",
+    "file_sizes": "equal:1",
+    "lambdas": "tiered_5",
+    "n": "49152",
+    "encoding_mode": "together",
+    "shared_strands": "5461",
+    "dropout_rate": "0.10",
+    "permanent_loss": "983",
+    "trials": "4",
+    "f": "32768",
+    "priority": "18"
+  },
+  "result": {
+    "encoding_mode": "together",
+    "dropout_rate": 0.1,
+    "permanent_loss": 983,
+    "e_hot_cond": 14610.5,
+    "e_cold_cond": 57150.5,
+    "t_lambda_cond": 1.976786199,
+    "std_weighted_cond": 0.994457827,
+    "p95_weighted_cond": 3.160836435,
+    "hot_success_rate": 1,
+    "cold_success_rate": 1,
+    "both_success_rate": 1,
+    "wasted_draws_mean": 5747,
+    "trials": 4,
+    "nominal_rate": 0.666666667,
+    "encode_time_ms": 0.000599,
+    "decode_time_ms": 78.494293,
+    "ins_rate": 0,
+    "del_rate": 0,
+    "sub_rate": 0,
+    "detection_rate": 1,
+    "correction_rate": 1,
+    "undetected_error_rate": 0,
+    "effective_goodput_rate": 0.666666667
+  },
+  "contributors": [
+    "anonymous",
+    "YourName"
+  ],
+  "script_hash": "7142cff9965ccc2d5475b783a46e6c5f7c8833dd8efe9933aedaac6b7330b620",
+  "validated_at": "2026-12-17T12:45:48Z",
+  "quorum": 2
+}
